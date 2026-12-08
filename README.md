@@ -1,4 +1,5 @@
 # Clinic CRM Demo v0.9
+[![Interactive Demo](https://img.shields.io/badge/Interactive_Demo-Try_Now-0D9488?style=for-the-badge&logo=github)](https://ebm97104-cmd.github.io/Clinic-CRM-Demo/)
 
 **A Persian, RTL clinic-management demo built with Python and Django.**
 
