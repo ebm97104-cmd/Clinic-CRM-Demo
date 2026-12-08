@@ -4,6 +4,22 @@
 
 > Portfolio / educational demonstration only. This repository is not certified or approved for real clinical use. Do not store real patient information in this demo.
 
+## Interactive portfolio / دموی تعاملی
+
+[Open demo files / فایل‌های دمو](docs/index.html) · [Screenshots / تصاویر](docs/gallery.html) · [Installation / راهنمای نصب](HELP.md)
+
+To launch in a browser without installing Django, enable GitHub Pages: Settings → Pages → Deploy from a branch → main → /docs → Save. Open the published URL shown by GitHub. Alternatively download the repository and open `docs/index.html` locally.
+
+برای اجرای دمو بدون نصب جنگو، در تنظیمات Pages شاخه main و پوشه /docs را انتخاب کنید. یا فایل docs/index.html را پس از استخراج پروژه در مرورگر باز کنید.
+
+The static demo is a frontend simulation with fictional data, not a live Django deployment. Changes reset on reload. / دمو شبیه‌سازی فرانت‌اند است و تغییرات با بازخوانی صفحه پاک می‌شوند.
+
+## Quick start / شروع سریع
+
+See **[HELP.md — How to Run the Project](HELP.md)** for step-by-step instructions in English and Persian.
+
+برای راهنمای مرحله‌به‌مرحله اجرای پروژه به فایل **[HELP.md — راهنمای اجرا](HELP.md)** مراجعه کنید.
+
 ## Overview
 
 Clinic CRM Demo is a Django-based clinic workflow prototype. The interface is primarily Persian (RTL), with Jalali-calendar support in the appointment workflow.
@@ -22,9 +38,13 @@ Clinic CRM Demo is a Django-based clinic workflow prototype. The interface is pr
 
 The exact availability of features depends on the configured user roles and the data entered into the demo database.
 
-## Screenshots
+## Screenshots / تصاویر واقعی
 
-Screenshots are intentionally not included in this source snapshot. Add only images captured from a clean demo database, with browser tabs, usernames, personal information and real patient data removed.
+Actual dashboard from an earlier development build (cropped and anonymized):
+
+![Clinic CRM dashboard](docs/screenshots/dashboard.png)
+
+[Gallery / گالری](docs/gallery.html)
 
 ## Technology
 
