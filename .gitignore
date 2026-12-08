@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Django / local data
+*.sqlite3
+*.db
+media/
+static_collected/
+staticfiles/
+*.log
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Test / coverage output
+.coverage
+htmlcov/
+.pytest_cache/
+
+# Build output
+build/
+dist/
+release/
+*.spec
